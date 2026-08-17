@@ -1,1 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shuaib | Personal Website</title>
 
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080808;color:white}
+nav{position:fixed;top:0;width:100%;padding:18px 8%;display:flex;justify-content:space-between;background:#0b0b0bee;backdrop-filter:blur(10px);z-index:10}
+.logo{font-size:25px;font-weight:bold}.logo span,h1 span,h2 span{color:#00ff88}
+nav a{color:white;text-decoration:none;margin-left:25px}
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle,#123b2b,#080808 55%)}
+.hero p{color:#aaa;font-size:19px;margin:20px 0 30px}
+h1{font-size:75px;margin:15px}
+h2{font-size:42px;margin-bottom:30px}
+.btn{display:inline-block;background:#00ff88;color:#000;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
+section{padding:100px 8%}
+.center{text-align:center;max-width:850px;margin:auto}
+.about{color:#aaa;font-size:18px}
+.cards{display:flex;gap:25px;max-width:1100px;margin:auto}
+.card{flex:1;background:#111;padding:30px;border:1px solid #222;border-radius:18px}
+.card h3{color:#00ff88;margin-bottom:12px}
+.card p{color:#aaa}
+.skills{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.skill{border:1px solid #333;padding:12px 22px;border-radius:30px}
+.contact{text-align:center}
+footer{text-align:center;padding:30px;border-top:1px solid #222;color:#777}
+@media(max-width:700px){nav ul{display:none}h1{font-size:50px}.cards{display:block}.card{margin:15px 0}}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Shuaib<span>.</span></div>
+<ul>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div>
+<p style="color:#00ff88;letter-spacing:3px">WELCOME TO MY WEBSITE</p>
+<h1>I'm <span>Shuaib</span></h1>
+<p>Welcome to my personal space on the web.</p>
+<a href="#about" class="btn">Explore</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+</section>
+
+<section id="about">
+<div class="center">
+<h2>About <span>Me</span></h2>
+<p class="about">
+Welcome to my personal website. This is a place where I share
+my professional journey, skills, experience and future goals.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="center">
+<h2>My <span>Skills</span></h2>
+<div class="skills">
+<div class="skill">Communication</div>
+<div class="skill">Team Work</div>
+<div class="skill">Leadership</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Microsoft Excel</div>
+<div class="skill">Business Operations</div>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="center">
+<h2>My <span>Experience</span></h2>
+<div class="cards">
+<div class="card">
+<h3>Professional</h3>
+<p>Working in a professional environment with focus on operations and teamwork.</p>
+</div>
+<div class="card">
+<h3>Education</h3>
+<p>Commerce background with interest in business and professional growth.</p>
+</div>
+<div class="card">
+<h3>Future Goals</h3>
+<p>Learning new skills and creating better opportunities for the future.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let's <span>Connect</span></h2>
+<p style="color:#aaa;margin-bottom:25px">Feel free to connect with me.</p>
+<a href="mailto:your-email@example.com" class="btn">Email Me</a>
+</div>
+</section>
+
+<footer>
+© 2026 <span>Shuaib</span> • All Rights Reserved
+</footer>
+
+</body>
+</html>
